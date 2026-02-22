@@ -14,9 +14,9 @@ st.set_page_config(page_title="Valoración Técnica 1:1", layout="centered")
 
 WHATSAPP_NUMERO = "573116651518"
 
-EMAIL_REMITENTE = "tucorreo@gmail.com"        # CAMBIAR
-EMAIL_APP_PASSWORD = "tu_app_password"        # CAMBIAR
-EMAIL_DESTINO_NOTIFICACION = "tucorreo@gmail.com"
+EMAIL_REMITENTE = "dicapacidad.colombia@gmail.com"        # CAMBIAR
+EMAIL_APP_PASSWORD = "Discapacidad2024"        # CAMBIAR
+EMAIL_DESTINO_NOTIFICACION = "dcreatiivomatt@gmail.com"
 
 # ==========================
 # BASE DE DATOS
